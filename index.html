@@ -1,1 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اكتشف السعودية | مشروع ساره فالح الحقباني</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: #f5f1e6;
+      color: #2f3a29;
+      line-height: 1.8;
+    }
+
+    /* شريط التنقل */
+    nav {
+      background-color: #4f5d3f;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    nav a {
+      color: #f5f1e6;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #e6dec8;
+      color: #3b472e;
+    }
+
+    /* الترويسة */
+    header {
+      background: linear-gradient(135deg, #556b2f, #3b4d21);
+      color: #f5f1e6;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      max-width: 650px;
+      margin: 0 auto 20px;
+      color: #ebe4d1;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #e6dec8;
+      color: #3b472e;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 24px;
+      border-radius: 25px;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    /* المحتوى الرئيسي */
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: #fffdf8;
+      border: 1px solid #dfd6c0;
+      border-radius: 14px;
+      padding: 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 10px rgba(79, 93, 63, 0.08);
+    }
+
+    section h2 {
+      color: #4f5d3f;
+      margin-bottom: 15px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #d5ccb3;
+      font-size: 1.6rem;
+    }
+
+    /* القوائم */
+    ol, ul {
+      padding-right: 25px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      background-color: #f7f3e8;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border-right: 4px solid #6b7b4c;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    li:hover {
+      background-color: #ece5d2;
+      transform: translateX(-4px);
+    }
+
+    .region-title {
+      font-weight: bold;
+      color: #3b4d21;
+    }
+
+    /* التذييل */
+    footer {
+      background-color: #4f5d3f;
+      color: #f5f1e6;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#features">مميزات السياحة</a>
+    <a href="#regions">أبرز المناطق</a>
+    <a href="#about">عن المشروع</a>
+  </nav>
+
+  <header id="home">
+    <h1>اكتشف السعودية</h1>
+    <p>رحلة سياحية داخلية لاستكشاف جمال التراث العريق، والطبيعة الخلابة، والنهضة الحديثة في المملكة العربية السعودية.</p>
+    <a href="#regions" class="btn">تصفح الوجهات السياحية</a>
+  </header>
+
+  <main>
+    <section id="features">
+      <h2>مميزات السياحة الداخلية في المملكة</h2>
+      <ol>
+        <li>تنوع جغرافي ومناخي فريد يجمع بين الجبال الخضراء، والصحاري الذهبية، والسواحل البحرية.</li>
+        <li>إرث تاريخي وثقافي عريق يضم مواقع مسجلة في قائمة التراث العالمي لليونسكو.</li>
+        <li>كرم الضيافة السعودية الأصيل وتنوع المأكولات الشعبية في كل منطقة.</li>
+        <li>تطور البنية التحتية وتوفر الفعاليات والمواسم الترفيهية طوال العام.</li>
+      </ol>
+    </section>
+
+    <section id="regions">
+      <h2>أبرز الوجهات والمناطق السياحية</h2>
+      <ul>
+        <li><span class="region-title">الرياض:</span> قلب المملكة النابض بالحياة، تجمع بين أصالة الدرعية التاريخية وروعة الأبراج والمشاريع الحديثة.</li>
+        <li><span class="region-title">العلا:</span> متحف مفتوح في قلب الطبيعة الصحراوية، تشتهر بالآثار النبطية وجبالها الصخرية المذهلة.</li>
+        <li><span class="region-title">جدة:</span> عروس البحر الأحمر، تتميز بكورنيشها الساحر وأجواء جدة التاريخية (البلد).</li>
+        <li><span class="region-title">أبها:</span> مدينة الضباب والطبيعة الخضراء، تشتهر بأجوائها الباردة وجبال السودة وتراثها العسيري الأصيل.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>عن المشروع</h2>
+      <p>يهدف هذا الموقع إلى التشجيع على السياحة الداخلية والتعريف بأبرز الوجهات والمميزات التي تزخر بها المملكة العربية السعودية، وذلك ضمن مشروع مادة التقنية الرقمية.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>إعداد الطالبة:</strong> ساره فالح الحقباني</p>
+    <p><strong>إشراف المعلمة:</strong> هدى العتيبي</p>
+    <p>جميع الحقوق محفوظة &copy; 2026 - اكتشف السعودية</p>
+  </footer>
+
+</body>
+</html>
